@@ -1,21 +1,21 @@
 # Omar Daniel Cabrera Amador
 
-Profesional de TI e infraestructura tecnologica, enfocado en servidores fisicos y virtuales, virtualizacion, alta disponibilidad, respaldos, monitoreo y continuidad operativa.
+Profesional de TI e infraestructura tecnológica, enfocado en servidores físicos y virtuales, virtualización, alta disponibilidad, respaldos, monitoreo y continuidad operativa.
 
-Actualmente colaboro en PEMEX dentro del area de TI e infraestructura de la Gerencia de Sistemas Digitales.
+Actualmente colaboro en PEMEX dentro del área de TI e infraestructura de la Gerencia de Sistemas Digitales.
 
 ## Enfoque profesional
 
-- Administracion de infraestructura TI
+- Administración de infraestructura TI
 - Servidores Windows y Linux
-- Virtualizacion con VMware y Proxmox
+- Virtualización con VMware y Proxmox
 - Alta disponibilidad y continuidad operativa
-- Monitoreo, respaldos y documentacion tecnica
-- Certificados SSL, balanceadores y servicios criticos
+- Monitoreo, respaldos y documentación técnica
+- Certificados SSL, balanceadores y servicios críticos
 
 ## Perfil
 
-Busco seguir creciendo en roles relacionados con infraestructura, administracion de servidores, virtualizacion, operacion de servicios criticos y coordinacion TI.
+Busco seguir creciendo en roles relacionados con infraestructura, administración de servidores, virtualización, operación de servicios críticos y coordinación TI.
 
 ## Enlaces
 
