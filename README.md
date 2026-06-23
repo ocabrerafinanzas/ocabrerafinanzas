@@ -1,16 +1,23 @@
-## Hi there 👋
+# Omar Daniel Cabrera Amador
 
-<!--
-**ocabrerafinanzas/ocabrerafinanzas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Profesional de TI e infraestructura tecnologica, enfocado en servidores fisicos y virtuales, virtualizacion, alta disponibilidad, respaldos, monitoreo y continuidad operativa.
 
-Here are some ideas to get you started:
+Actualmente colaboro en PEMEX dentro del area de TI e infraestructura de la Gerencia de Sistemas Digitales.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Enfoque profesional
+
+- Administracion de infraestructura TI
+- Servidores Windows y Linux
+- Virtualizacion con VMware y Proxmox
+- Alta disponibilidad y continuidad operativa
+- Monitoreo, respaldos y documentacion tecnica
+- Certificados SSL, balanceadores y servicios criticos
+
+## Perfil
+
+Busco seguir creciendo en roles relacionados con infraestructura, administracion de servidores, virtualizacion, operacion de servicios criticos y coordinacion TI.
+
+## Enlaces
+
+- LinkedIn: https://www.linkedin.com/in/omar-daniel-cabrera-amador/
+- YouTube: https://www.youtube.com/@omardanielcabreraamador3311
